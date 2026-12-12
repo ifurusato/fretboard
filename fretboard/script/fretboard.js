@@ -66,8 +66,8 @@
     "A-moorish-phrygian": "♯", "B♭-moorish-phrygian": "♭", "B-moorish-phrygian": "♯", "C-moorish-phrygian": "♯", "D♭-moorish-phrygian": "♭", "D-moorish-phrygian": "♯", "E♭-moorish-phrygian": "♭", "E-moorish-phrygian": "♯", "F-moorish-phrygian": "♭", "F♯-moorish-phrygian": "♯", "G-moorish-phrygian": "♯", "A♭-moorish-phrygian": "♭",
     "A-mixo-dorian-blues": "♭", "B♭-mixo-dorian-blues": "♭", "B-mixo-dorian-blues": "♭", "C-mixo-dorian-blues": "♭", "D♭-mixo-dorian-blues": "♭", "D-mixo-dorian-blues": "♭", "E♭-mixo-dorian-blues": "♭", "E-mixo-dorian-blues": "♭", "F-mixo-dorian-blues": "♭", "F♯-mixo-dorian-blues": "♭", "G-mixo-dorian-blues": "♭", "A♭-mixo-dorian-blues": "♭",
     "A-half-whole-dim": "♭", "B♭-half-whole-dim": "♭", "B-half-whole-dim": "♭", "C-half-whole-dim": "♭", "D♭-half-whole-dim": "♭", "D-half-whole-dim": "♭", "E♭-half-whole-dim": "♭", "E-half-whole-dim": "♭", "F-half-whole-dim": "♭", "F♯-half-whole-dim": "♭", "G-half-whole-dim": "♭", "A♭-half-whole-dim": "♭",
-    "A-whole-tone": "♯", "A♯-whole-tone": "♯", "B-whole-tone": "♯", "C-whole-tone": "♯", "C♯-whole-tone": "♯", "D-whole-tone": "♯", "D♯-whole-tone": "♯", "E-whole-tone": "♯", "F-whole-tone": "♯", "F♯-whole-tone": "♯", "G-whole-tone": "♯", "G♯-whole-tone": "♯",
 
+    "A-whole-tone": "♯", "A♯-whole-tone": "♯", "B-whole-tone": "♯", "C-whole-tone": "♯", "C♯-whole-tone": "♯", "D-whole-tone": "♯", "D♯-whole-tone": "♯", "E-whole-tone": "♯", "F-whole-tone": "♯", "F♯-whole-tone": "♯", "G-whole-tone": "♯", "G♯-whole-tone": "♯",
     "A-mess-2": "♭", "B♭-mess-2": "♭", "B-mess-2": "♭", "C-mess-2": "♭", "D♭-mess-2": "♭", "D-mess-2": "♭", "E♭-mess-2": "♭", "E-mess-2": "♭", "F-mess-2": "♭", "G♭-mess-2": "♭", "G-mess-2": "♭", "A♭-mess-2": "♭",
     "A-mess-3": "♭", "B♭-mess-3": "♭", "B-mess-3": "♭", "C-mess-3": "♭", "D♭-mess-3": "♭", "D-mess-3": "♭", "E♭-mess-3": "♭", "E-mess-3": "♭", "F-mess-3": "♭", "G♭-mess-3": "♭", "G-mess-3": "♭", "A♭-mess-3": "♭",
     "A-mess-4": "♭", "B♭-mess-4": "♭", "B-mess-4": "♭", "C-mess-4": "♭", "D♭-mess-4": "♭", "D-mess-4": "♭", "E♭-mess-4": "♭", "E-mess-4": "♭", "F-mess-4": "♭", "F♭-mess-4": "♭", "G-mess-4": "♭", "A♭-mess-4": "♭",
@@ -128,12 +128,13 @@
     [0, 2, 4, 6, 8, 10, 12],          // Mixo-Dorian Blues
     [0, 1, 3, 4, 6, 7, 9, 10, 11],    // Half-Whole Diminished
   
-    [0, 2, 4, 6, 8, 10, 12],          // Messiaen First Mode (Whole Tone)
-    [0, 2, 3, 4, 6, 7, 8, 10, 11, 12], // Messiaen Second Mode
-    [0, 1, 2, 5, 6, 7, 8, 11, 12],    // Messiaen Third Mode
-    [0, 1, 5, 6, 7, 11, 12],          // Messiaen Fourth Mode
-    [0, 2, 4, 5, 6, 8, 10, 11, 12],   // Messiaen Fifth Mode
-    [0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12] // Messiaen Sixth Mode
+    [0, 2, 4, 6, 8, 10, 12],            // Messaien Mode 1 (whole tone)
+    [0, 1, 3, 4, 6, 7, 9, 10, 12],      // Messaien Mode 2: Octatonic
+    [0, 2, 3, 4, 6, 7, 8, 10, 11, 12],  // Messaien Mode 3
+    [0, 1, 2, 5, 6, 7, 8, 11, 12],      // Messaien Mode 4
+    [0, 1, 5, 6, 7, 11, 12],            // Messaien Mode 5
+    [0, 2, 4, 5, 6, 8, 10, 11, 12],     // Messaien Mode 6
+    [0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12] // Messaien Mode 7
   ],
   scalesx = [
     [0, 2, 4, 5, 7, 9, 11, 12],  // C Ionian
